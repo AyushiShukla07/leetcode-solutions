@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0135-candy) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0162-find-peak-element](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0268-missing-number) |
 | [0463-island-perimeter](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0463-island-perimeter) |
 | [0523-continuous-subarray-sum](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0268-missing-number) |
 | [0523-continuous-subarray-sum](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0525-contiguous-array) |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0268-missing-number) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0912-sort-an-array](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0912-sort-an-array) |
@@ -212,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0912-sort-an-array) |
 ## Merge Sort
 |  |
@@ -249,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0912-sort-an-array) |
 ## Sliding Window
 |  |
@@ -258,4 +263,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/2k24csaiml1b2410765-web/leetcode-solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
